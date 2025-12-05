@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Dominik</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Fixierte gläserne Navbar -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="#hero" class="logo">Dominik<span>.Dev</span></a>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#about">Über mich</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projekte</a>
+                <a href="#contact">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Zentrierter Inhaltsbereich -->
+    <main class="main-wrapper">
+
+        <!-- HERO mit Hintergrundbild dahinter -->
+        <section id="hero" class="section hero glass-card">
+            <div class="hero-top">
+                <img src="bilder/profil.jpg" alt="Profilbild von Dominik" class="hero-profilbild">
+
+                <div class="hero-text">
+                    <h1 class="fade-in-right">
+                        Hallo, ich bin Dominik.
+                    </h1>
+                    <p class="fade-in-right delay-1">
+                        Angehender Fachinformatiker für Anwendungsentwicklung.<br>
+                        Ich baue moderne Web- und Softwarelösungen mit Fokus auf Frontend und Backend.
+                    </p>
+                    <a href="#projects" class="btn fade-in-right delay-2">
+                        Meine Projekte ansehen
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-bottom fade-in-up delay-3">
+                <p class="hero-tagline">
+                    <span>Full-Stack Enthusiast</span> ·
+                    <span>Sauberer Code</span> ·
+                    <span>Moderne Weboberflächen</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Über mich -->
+        <section id="about" class="section glass-card">
+            <h2 class="section-title">Über mich</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Mein Weg in die IT begann aus Neugier – der Wunsch zu verstehen,
+                        <strong>wie Anwendungen funktionieren</strong>, die ich täglich nutze.
+                        Schnell habe ich gemerkt, wie viel Spaß es macht, eigene Ideen in Code zu verwandeln.
+                    </p>
+                    <p>
+                        Aktuell absolviere ich meine <strong>Umschulung zum Fachinformatiker für
+                            Anwendungsentwicklung</strong>.
+                        Besonders mag ich die Kombination aus <strong>logischem Denken im Backend</strong> und
+                        <strong>ansprechenden, nutzerfreundlichen Interfaces im Frontend</strong>.
+                    </p>
+                    <p>
+                        Für mich ist Softwareentwicklung wie ein digitales Handwerk: aus einer Idee wird
+                        Schritt für Schritt etwas Greifbares – ein Tool, eine Website, eine Lösung.
+                    </p>
+                </div>
+                <div class="about-focus">
+                    <h3>Mein Fokus</h3>
+                    <ul class="focus-list">
+                        <li class="focus-item">
+                            <strong>Frontend Entwicklung</strong>
+                            <span>HTML, CSS, JavaScript, React</span>
+                        </li>
+                        <li class="focus-item">
+                            <strong>Backend & Software</strong>
+                            <span>Java, PHP, Python</span>
+                        </li>
+                        <li class="focus-item">
+                            <strong>Datenbanken</strong>
+                            <span>SQL · einfache Datenmodelle · Abfragen</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="section glass-card">
+            <h2 class="section-title">Technologien</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">Java</span>
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Git</span>
+            </div>
+        </section>
+
+        <!-- Projekte -->
+        <section id="projects" class="section glass-card">
+            <h2 class="section-title">Meine Projekte</h2>
+            <div class="projects-grid">
+
+                <article class="project-card hover-lift">
+                    <h3>Webbasierte Zeiterfassung</h3>
+                    <p>
+                        Eine Zeiterfassungs-Anwendung mit Benutzerlogin, Erfassung von Arbeitszeiten
+                        und einfacher Auswertung.
+                    </p>
+                    <ul class="tech-stack">
+                        <li>PHP</li>
+                        <li>SQL</li>
+                        <li>HTML/CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                </article>
+
+                <article class="project-card hover-lift">
+                    <h3>Programm für Bauteil-Bearbeitung</h3>
+                    <p>
+                        Software zur Steuerung einer Laseranlage für Bauteile – inklusive Eingabeoberfläche
+                        und Validierung der Daten.
+                    </p>
+                    <ul class="tech-stack">
+                        <li>JavaScript</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </article>
+
+                <article class="project-card hover-lift">
+                    <h3>Portfolio Website</h3>
+                    <p>
+                        Diese Seite – modernes Design mit Glassmorphism, Animations-
+                        und Scroll-Effekten.
+                    </p>
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>Responsives Layout</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Footer Bereich -->
+        <footer class="footer-section" id="contact">
+            <div class="container">
+                <!-- Kontakt-CTAs (Finden, Anrufen, Mailen) -->
+                <div class="footer-cta">
+                    <!-- Standort -->
+                    <div class="single-cta">
+                        <!-- Icon: Map-Marker (Lucide) -->
+                        <svg class="cta-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <div class="cta-text">
+                            <h4>Standort</h4>
+                            <span>Im Uthoff 3, 33719 Bielefeld</span>
+                        </div>
+                    </div>
+                    <!-- Telefon -->
+                    <div class="single-cta">
+                        <!-- Icon: Phone (Lucide) -->
+                        <svg class="cta-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 3.08 2h3a2 2 0 0 1 2 1.72c.15.96.41 1.91.75 2.81.57 1.45-1.07 3.25-1.85 4.02L7.95 14M16 3H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z">
+                            </path>
+                        </svg>
+                        <div class="cta-text">
+                            <h4>Anrufen</h4>
+                            <span>+49 171/9498654</span>
+                        </div>
+                    </div>
+                    <!-- E-Mail -->
+                    <div class="single-cta">
+                        <!-- Icon: Mail (Lucide) -->
+                        <svg class="cta-icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                            </path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <div class="cta-text">
+                            <h4>Mailen Sie mir</h4>
+                            <span>d.d98@hotmail.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-content">
+                    <div class="footer-grid">
+                        <!-- Spalte 1: Info & Social Media -->
+                        <div class="footer-widget">
+                            <div class="footer-logo">
+                                <a href="#"><span class="logo">Dominik<span
+                                            style="color:#22c55e;">.Dev</span></span></a>
+                            </div>
+                            <div class="footer-text">
+                                <p>Dies ist die Portfolio-Website von Dominik. Hier finden Sie Informationen zu meinen
+                                    technischen Fähigkeiten, Projekten und meinem Werdegang als angehender
+                                    Fachinformatiker.</p>
+                            </div>
+                            <div class="footer-social-icon">
+                                <span>Folgen Sie mir</span>
+                                <div style="display: flex; gap: 10px;">
+                                    <!-- Facebook Icon (Font Awesome Path) -->
+                                    <a href="#" title="Facebook" class="social-link facebook-bg">
+                                        <svg class="social-icon-svg" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512">
+                                            <path
+                                                d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l98.2 0 0-145.8-52.8 0 0-78.2 52.8 0 0-33.7c0-87.1 39.4-127.5 125-127.5 16.2 0 44.2 3.2 55.7 6.4l0 70.8c-6-.6-16.5-1-29.6-1-42 0-58.2 15.9-58.2 57.2l0 27.8 83.6 0-14.4 78.2-69.3 0 0 145.8 129 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32z" />
+                                        </svg>
+                                    </a>
+                                    <!-- Twitter Icon (Font Awesome Path) -->
+                                    <a href="#" title="Twitter" class="social-link twitter-bg">
+                                        <svg class="social-icon-svg" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512">
+                                            <path
+                                                d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64L448 96c0-35.3-28.7-64-64-64L64 32zm297.1 84l-103.8 118.6 122.1 161.4-95.6 0-74.8-97.9-85.7 97.9-47.5 0 111-126.9-117.1-153.1 98 0 67.7 89.5 78.2-89.5 47.5 0zM323.3 367.6l-169.9-224.7-28.3 0 171.8 224.7 26.4 0z" />
+                                        </svg>
+                                    </a>
+                                    <!-- Instagram Icon (Original Path) -->
+                                    <a href="#" title="Instagram" class="social-link instagram-bg">
+                                        <svg class="social-icon-svg" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512">
+                                            <path
+                                                d="M194.4 211.7a53.3 53.3 0 1 0 59.2 88.6 53.3 53.3 0 1 0 -59.2-88.6zm142.3-68.4c-5.2-5.2-11.5-9.3-18.4-12-18.1-7.1-57.6-6.8-83.1-6.5-4.1 0-7.9 .1-11.2 .1s-7.2 0-11.4-.1c-25.5-.3-64.8-.7-82.9 6.5-6.9 2.7-13.1 6.8-18.4 12s-9.3 11.5-12 18.4c-7.1 18.1-6.7 57.7-6.5 83.2 0 4.1 .1 7.9 .1 11.1s0 7-.1 11.1c-.2 25.5-.6 65.1 6.5 83.2 2.7 6.9 6.8 13.1 12 18.4s11.5 9.3 18.4 12c18.1 7.1 57.6 6.8 83.1 6.5 4.1 0 7.9-.1 11.2-.1s7.2 0 11.4 .1c25.5 .3 64.8 .7 82.9-6.5 6.9-2.7 13.1-6.8 18.4-12s9.3-11.5 12-18.4c7.2-18 6.8-57.4 6.5-83 0-4.2-.1-8.1-.1-11.4s0-7.1 .1-11.4c.3-25.5 .7-64.9-6.5-83-2.7-6.9-6.8-13.1-12-18.4l0 .2zm-67.1 44.5c18.1 12.1 30.6 30.9 34.9 52.2s-.2 43.5-12.3 61.6c-6 9-13.7 16.6-22.6 22.6s-19 10.1-29.6 12.2c-21.3 4.2-43.5-.2-61.6-12.3s-30.6-30.9-34.9-52.2 .2-43.5 12.2-61.6 30.9-30.6 52.2-34.9 43.5 .2 61.6 12.2l.1 0zm29.2-1.3c-3.1-2.1-5.6-5.1-7.1-8.6s-1.8-7.3-1.1-11.1 2.6-7.1 5.2-9.8s6.1-4.5 9.8-5.2 7.6-.4 11.1 1.1 6.5 3.9 8.6 7 3.2 6.8 3.2 10.6c0 2.5-.5 5-1.4 7.3s-2.4 4.4-4.1 6.2-3.9 3.2-6.2 4.2-4.8 1.5-7.3 1.5c-3.8 0-7.5-1.1-10.6-3.2l-.1 0zM448 96c0-35.3-28.7-64-64-64L64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64L448 96zM357 389c-18.7 18.7-41.4 24.6-67 25.9-26.4 1.5-105.6 1.5-132 0-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132 1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0 25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9-1.3 25.6-7.1 48.3-25.8 67l0 .1z" />
+                                        </svg>
+                                    </a>
+                                    <!-- Google Icon (Font Awesome Path) -->
+                                    <a href="#" title="Google" class="social-link google-bg">
+                                        <svg class="social-icon-svg" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512">
+                                            <path
+                                                d="M448 96c0-35.3-28.7-64-64-64L64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320zM357 389c-18.7 18.7-41.4 24.6-67 25.9-26.4 1.5-105.6 1.5-132 0-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132 1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0 25.6 1.3 48.3 7.1 67 25.8s24.6 41.4 25.8 67c1.5 26.3 1.5 105.4 0 131.9-1.3 25.6-7.1 48.3-25.8 67l0 .1z" />
+                                        </svg>
+                                    </a>
+                                    <a href="#" title="Linkedin" class="social-link linkedin-bg">
+                                        <svg class="social-icon-svg" xmlns="http://www.w3.org/2000/svg"
+                                            viewBox="0 0 448 512"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                            <path
+                                                d="M64 32C28.7 32 0 60.7 0 96L0 416c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-320c0-35.3-28.7-64-64-64L64 32zm5 170.2l66.5 0 0 213.8-66.5 0 0-213.8zm71.7-67.7a38.5 38.5 0 1 1 -77 0 38.5 38.5 0 1 1 77 0zM317.9 416l0-104c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9l0 105.8-66.4 0 0-213.8 63.7 0 0 29.2 .9 0c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9l0 117.2-66.4 0z" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Spalte 2: Nützliche Links -->
+                        <div class="footer-widget">
+                            <div class="footer-widget-heading">
+                                <h3>Nützliche Links</h3>
+                            </div>
+                            <ul>
+                                <li><a href="#">Home</a></li>
+                                <li><a href="#about">Über mich</a></li>
+                                <li><a href="#skills">Skills</a></li>
+                                <li><a href="#projects">Projekte</a></li>
+                                <li><a href="#contact">Kontakt</a></li>
+                                <li><a href="#">Impressum</a></li>
+                                <li><a href="#">Datenschutz</a></li>
+                                <li><a href="#">Lebenslauf</a></li>
+                            </ul>
+                        </div>
+
+
+                        </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            </div>
+            </div>
+
+            <!-- Copyright Bereich -->
+            <div class="copyright-area">
+                <div class="container">
+                    <div class="copyright-content">
+                        <div class="copyright-text">
+                            <p>Copyright &copy; 2025, Alle Rechte vorbehalten. Erstellt von Dominik.</p>
+                        </div>
+                        <div class="footer-menu">
+                            <ul>
+                                <li><a href="#">Home</a></li>
+                                <li><a href="#">AGB</a></li>
+                                <li><a href="#">Datenschutz</a></li>
+                                <li><a href="#">Impressum</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+</body>
+
+</html>
